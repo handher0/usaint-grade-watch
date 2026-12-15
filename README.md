@@ -2,7 +2,7 @@
 
 숭실대학교 유세인트에 성적이 입력되거나 바뀌면 Mac 알림을 띄우는 스크립트입니다.
 
-학교 공식 프로그램이 아니며, 비공식 클라이언트 [rusaint](https://github.com/EATSTEAK/rusaint)를 사용합니다.
+[rusaint](https://github.com/EATSTEAK/rusaint)를 사용합니다.
 
 ## 동작 방식
 

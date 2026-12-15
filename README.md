@@ -1,4 +1,5 @@
 # usaint-grade-watch
+<img width="362" height="213" alt="image" src="https://github.com/user-attachments/assets/f0dd0bca-45be-45eb-945f-10efc643a132" />
 
 숭실대학교 유세인트에 성적이 입력되거나 바뀌면 Mac 알림을 띄우는 스크립트입니다.
 

@@ -1,0 +1,7 @@
+# 학번, 성적, 실행 기록이 들어 있으므로 올리지 않음
+state.json
+state.tmp
+watch.log
+venv/
+__pycache__/
+.DS_Store
